@@ -6,6 +6,8 @@
 
 I build practical software—from multimodal AI systems and computer vision pipelines to bots, scrapers, and developer tools.
 
+**[Portfolio](https://krishangnaikar.com/)**
+
 [![GitHub](https://img.shields.io/badge/GitHub-krishangnaikar-181717?style=for-the-badge&logo=github)](https://github.com/krishangnaikar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/krishang-naikar-26aa6a255)
 
@@ -86,6 +88,8 @@ A **one-qubit classical simulator built in redstone**, using stabilizer-state en
 </table>
 
 **Also built:** [Minecraft-Mod](https://github.com/krishangnaikar/Minecraft-Mod) — Java-based Minecraft modding experiments.
+
+**Full portfolio:** [Explore all projects](https://krishangnaikar.com/projects)
 
 **See more:** [Browse all my repositories →](https://github.com/krishangnaikar?tab=repositories)
 
